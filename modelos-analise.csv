@@ -132,3 +132,5 @@ Codigo;Nome do Modelo;Categoria;Perfil;Palavras_Chave;Sistema
 6081;"Carta Precatória para intimar réu a comparecer a audiência (quando não for possível expedir pela tarefa ""Analisar Processos"")";CARTA PRECATÓRIA;Magistrado;carta precatoria,audiencia,reu outra comarca,intimar reu;Apenas PJE
 6083;"Carta Precatória Notificatória (quando não for possível expedir pela tarefa ""Analisar Processos"")";CARTA PRECATÓRIA;Magistrado;carta precatoria,notificacao,notificar pessoa, audiencia;Apenas PJE
 6085;Certidão - Indicar que o processo já se encontra na tarefa;Certidão;Servidor;certidão, processo, tarefa;Apenas PJE
+50201;Notificação de Vítima ou Testemunha - Mandado de Linguagem Simples;Mandado;Servidor;mandado, linguagem, simples, audiencia, menor, vitima, testemunha, labluz;Apenas PJE
+6087;Carta Precatória para intimar partes de audiência - Varas da Criança;CARTA PRECATÓRIA;Magistrado;precatória, réu, testemunha, intimação, notificação, audiencia, criança;Apenas PJE
